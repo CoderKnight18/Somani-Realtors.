@@ -218,6 +218,27 @@ dialog.chat {
     font-size: 13px;
   }
 }
+@media (max-width: 650px) {
+  body .ask-fab {
+    top: 15px;
+    right: 124px;
+    bottom: auto !important;
+    z-index: 41;
+    height: 35px;
+    padding: 6px 10px;
+    font-size: 12px;
+    gap: 5px;
+    box-shadow: none;
+  }
+  .ask-fab svg { width: 15px; }
+}
+@media (max-width: 389px) {
+  .ask-fab svg { display: none; }
+}
+@media (max-width: 355px) {
+  body .ask-fab { font-size: 0; gap: 0; }
+  .ask-fab svg { display: block; }
+}
 @media (max-width: 400px) {
   .smart-tools button {
     font-size: 11px;
